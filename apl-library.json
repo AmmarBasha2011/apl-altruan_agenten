@@ -1,0 +1,20 @@
+{
+  "name": "altruan_agenten",
+  "package": "altruan-agenten",
+  "version": "1.0.0",
+  "title": "مكتبة altruan_agenten للغة APL",
+  "description": "مكتبة altruan_agenten للغة APL. كلمات عربية للغة APL تلف حزمة altruan_agenten.",
+  "entry": "altruan_agenten_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "altruan-agenten"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "altruan_agenten"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-altruan_agenten"
+}
